@@ -1,0 +1,153 @@
+{
+  "name": "local-tab-complete",
+  "displayName": "Local Tab Complete",
+  "description": "VS Code inline code completion for local models through Ollama or LM Studio.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thetruemank/local-tab-complete.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Thetruemank/local-tab-complete/issues"
+  },
+  "homepage": "https://github.com/Thetruemank/local-tab-complete#readme",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onCommand:localTabComplete.openControlPanel",
+    "onCommand:localTabComplete.refreshModels",
+    "onCommand:localTabComplete.selectModel",
+    "onCommand:localTabComplete.toggleEnabled"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "localTabComplete.openControlPanel",
+        "title": "Local Tab Complete: Open Control Panel"
+      },
+      {
+        "command": "localTabComplete.refreshModels",
+        "title": "Local Tab Complete: Refresh Local Models"
+      },
+      {
+        "command": "localTabComplete.selectModel",
+        "title": "Local Tab Complete: Select Model"
+      },
+      {
+        "command": "localTabComplete.toggleEnabled",
+        "title": "Local Tab Complete: Toggle Completion"
+      }
+    ],
+    "configuration": {
+      "title": "Local Tab Complete",
+      "properties": {
+        "localTabComplete.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable inline local model code completion."
+        },
+        "localTabComplete.providerMode": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "ollama",
+            "lmstudio"
+          ],
+          "default": "auto",
+          "description": "Which provider to use for completions."
+        },
+        "localTabComplete.selectedModel": {
+          "type": "string",
+          "default": "",
+          "description": "Preferred model name. Leave empty to use the first detected compatible model."
+        },
+        "localTabComplete.ollamaBaseUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:11434",
+          "description": "Base URL for your local Ollama server."
+        },
+        "localTabComplete.lmStudioBaseUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:1234",
+          "description": "Base URL for your local LM Studio server."
+        },
+        "localTabComplete.maxPrefixLines": {
+          "type": "number",
+          "default": 120,
+          "minimum": 20,
+          "maximum": 400,
+          "description": "How many lines before the cursor are included in the prompt."
+        },
+        "localTabComplete.maxSuffixLines": {
+          "type": "number",
+          "default": 40,
+          "minimum": 0,
+          "maximum": 200,
+          "description": "How many lines after the cursor are included in the prompt."
+        },
+        "localTabComplete.maxTokens": {
+          "type": "number",
+          "default": 48,
+          "minimum": 8,
+          "maximum": 512,
+          "description": "Maximum number of generated tokens for each completion request."
+        },
+        "localTabComplete.maxPrefixChars": {
+          "type": "number",
+          "default": 2500,
+          "minimum": 200,
+          "maximum": 12000,
+          "description": "Maximum prefix characters included in a completion request."
+        },
+        "localTabComplete.maxSuffixChars": {
+          "type": "number",
+          "default": 800,
+          "minimum": 0,
+          "maximum": 6000,
+          "description": "Maximum suffix characters included in a completion request."
+        },
+        "localTabComplete.temperature": {
+          "type": "number",
+          "default": 0.2,
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Sampling temperature for completion generation."
+        },
+        "localTabComplete.requestTimeoutMs": {
+          "type": "number",
+          "default": 12000,
+          "minimum": 1000,
+          "maximum": 60000,
+          "description": "Timeout for local provider requests in milliseconds."
+        },
+        "localTabComplete.minPrefixChars": {
+          "type": "number",
+          "default": 8,
+          "minimum": 0,
+          "maximum": 120,
+          "description": "Minimum characters before the cursor before requesting a completion."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -watch -p .",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.6.2",
+    "@types/node": "^22.15.3",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,87 @@
+PolyForm Noncommercial License 1.0.0
+
+https://polyformproject.org/licenses/noncommercial/1.0.0/
+
+Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all your
+licenses.
+
+Copyright License
+
+The licensor grants you a copyright license to do everything you
+might do with the software that would otherwise infringe the
+licensor's copyright in it for any permitted purpose.
+
+Limitations
+
+You may use this software only for noncommercial purposes.
+
+Noncommercial Purposes
+
+Any purpose that is not primarily intended for or directed toward
+commercial advantage or monetary compensation.
+
+Personal Uses
+
+Personal use for research, experiment, and testing for the
+benefit of public knowledge, personal study, private
+entertainment, hobby projects, or amateur pursuit, without any
+anticipated commercial application, is noncommercial.
+
+Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization, or government
+institution, for the public benefit or other noncommercial
+purposes, is noncommercial.
+
+Fair Use
+
+This license does not limit any right you have under applicable
+copyright doctrines of fair use, fair dealing, or other
+equivalents.
+
+Patent License
+
+The licensor grants you a patent license for the software that
+would otherwise infringe any patent claims the licensor can
+license, or becomes able to license.
+
+Notices
+
+You must ensure that everyone who gets a copy of any part of this
+software from you, with or without changes, also gets the text of
+this license or a link to <https://polyformproject.org/licenses/noncommercial/1.0.0/>.
+
+Excuse
+
+If anyone notifies you in writing that you have not complied with
+Notices, you can keep your license by taking all practical steps
+to comply within 30 days after the notice. If you do not do so,
+your license ends immediately.
+
+Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+Violations
+
+The first time you are notified in writing that you have violated
+any term of this license, or done anything with the software not
+covered by your license, your license can nonetheless continue if
+you take all practical steps to comply within 32 days after the
+notice. Otherwise, all your licenses end immediately.
+
+No Liability
+
+As far as the law allows, the software comes as is, without any
+warranty or condition, and the licensor will not be liable to you
+for any damages arising out of these terms or the use or nature
+of the software, under any kind of legal claim.

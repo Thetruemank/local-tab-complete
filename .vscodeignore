@@ -1,0 +1,5 @@
+src/**
+tsconfig.json
+.gitignore
+.git/**
+README.dev.md

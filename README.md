@@ -84,4 +84,3 @@ The packaged extension will be created as a `.vsix` file in the project root.
 
 This project uses the PolyForm Noncommercial License 1.0.0.
 
-That means people can copy, modify, and share the code for non-commercial use, but they cannot use it commercially without separate permission from you.
